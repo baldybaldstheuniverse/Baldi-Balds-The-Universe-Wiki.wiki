@@ -5,7 +5,7 @@ testtt
   <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" alt="help me">
 </div>
 
-<table width="100%" style="border: 2px solid #444; border-collapse: collapse; background-color: #1e1e1e; font-family: sans-serif; font-size: 13px; color: #fff; margin-top: 30px;">
+<table align="center" width="100%" style="border: 2px solid #444; border-collapse: collapse; background-color: #1e1e1e; font-family: sans-serif; font-size: 13px; color: #fff; margin-top: 30px;">
   <tr>
     <th colspan="2" style="background-color: #2e5c2e; border-bottom: 2px solid #444; padding: 8px; text-align: center; font-size: 15px; letter-spacing: 1px;">
       Characters
