@@ -1,3 +1,1 @@
-what is a side bar?
-[[Home]]
-[[Story]]
+### BALDI BALDS THE UNIVERSE "v1.3" COMING IN MID/LATE SUMMER!
