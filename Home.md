@@ -1,64 +1,85 @@
 # Welcome to the Baldi-Balds-The-Universe-Wiki wiki!
 testtt
 
+> [!IMPORTANT]
+> ### What da helllllll! This page contains important SPOILERS! You've been warned.
+> <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="100" style="vertical-align: middle; margin-right: 5px;"> 
+
 <div align="center">
   <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" alt="help me">
 </div>
 
-<table align="center" width="100%" style="border: 2px solid #444; border-collapse: collapse; background-color: #1e1e1e; font-family: sans-serif; font-size: 13px; color: #fff; margin-top: 30px;">
+<table align="center">
   <tr>
-    <th colspan="1" style="background-color: #2e5c2e; border-bottom: 2px solid #444; padding: 8px; text-align: center; font-size: 30px; letter-spacing: 1px;">
+    <th>
       CHARACTERS
+    </th>
+    <th>
+      MECHANICS
     </th>
   </tr>
 
   <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #a6ffa6;">
+    <td>
       <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Friendly|Friendly NPC]]
     </td>
-  </tr>
-
-  <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #a6ffa6;">
-      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Enemy|Enemy NPC]]
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Fake Ads]]
     </td>
   </tr>
 
   <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #a6ffa6;">
-      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Random|Random NPC]]
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Enemy|Enemy NPC]]
+    </td>
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Events]]
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Spawned|Spawned NPC]]
+    </td>
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Bald's Selector]]
     </td>
   </tr>  
 
   <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #a6ffa6;">
+    <td>
       <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Event|Event NPC]]
+    </td>
+    <td>
+      <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" height="40" style="vertical-align: middle; margin-right: 5px;"> [[Extra Life]]
     </td>
   </tr>
 
+
+
 </table>
 
-<table align="center" width="100%" style="border: 2px solid #444; border-collapse: collapse; background-color: #1e1e1e; font-family: sans-serif; font-size: 13px; color: #fff; margin-top: 30px;">
+<table align="center">
   <tr>
-    <th colspan="2" style="background-color: #2e5c2e; border-bottom: 2px solid #444; padding: 8px; text-align: center; font-size: 15px; letter-spacing: 1px;">
+    <th colspan="2">
       Characters
     </th>
   </tr>
 
   <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #a6ffa6;">
+    <td>
       FRIENDLY
     </td>
-    <td style="border-bottom: 1px solid #333; padding: 8px; line-height: 1.8;">
+    <td>
       [[Baldi]] • [[Principal of the Thing]] • [[Playtime]] • [[Gotta Sweep]]
     </td>
   </tr>
 
   <tr>
-    <td style="background-color: #2a2a2a; border-right: 2px solid #444; border-bottom: 1px solid #333; padding: 8px; font-weight: bold; text-align: center; color: #ffb3b3;">
+    <td>
       HOSTILE
     </td>
-    <td style="border-bottom: 1px solid #333; padding: 8px; line-height: 1.8;">
+    <td>
       [[YOU]] • [[CANT]] • [[STOP]] • [[ME]]
     </td>
   </tr>
