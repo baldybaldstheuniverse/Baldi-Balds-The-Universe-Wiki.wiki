@@ -1,9 +1,9 @@
 Welcome to the Baldi-Balds-The-Universe-Wiki wiki!
 test
 
-<center>
-![alt](https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif)
-</center>
+<div align="center">
+  <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" alt="help me">
+</div>
 
 <table width="100%" style="border: 2px solid #444; border-collapse: collapse; background-color: #1e1e1e; font-family: sans-serif; font-size: 13px; color: #fff; margin-top: 30px;">
   <tr>
