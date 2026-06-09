@@ -1,4 +1,4 @@
-# Welcome to the Baldi-Balds-The-Universe-Wiki wiki!
+# Welcome to the Baldi Balds The Universe Wiki!
 testtt
 
 > [!IMPORTANT]
@@ -12,10 +12,25 @@ testtt
 <table align="center">
   <tr>
     <th>
-      CHARACTERS
+      [[CHARACTERS|Characters]]
     </th>
     <th>
-      MECHANICS
+      [[MECHANICS|Mechanics]]
+    </th>
+    <th>
+      [[ITEMS|Items]]
+    </th>
+    <th>
+      [[ROOMS|Rooms]]
+    </th>
+    <th>
+      [[FAKE ADS|Fake Ads]]
+    </th>
+    <th>
+      [[EVENTS|Events]]
+    </th>
+    <th>
+      [[STORY|Story]]
     </th>
   </tr>
 
@@ -55,14 +70,12 @@ testtt
     </td>
   </tr>
 
-
-
 </table>
 
 <table align="center">
   <tr>
     <th colspan="2">
-      Characters
+      [[Characters]]
     </th>
   </tr>
 
