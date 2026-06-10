@@ -2,7 +2,7 @@
 testtt
 
 >[!Important]
-> Tables cut off. To see them fully, scroll to the right or left.
+> Tables may cut off on smaller screens. To see them fully, scroll to the right or left.
 
 <div align="center">
   <img src="https://media1.tenor.com/m/8rnIrZ3GchQAAAAC/twerk-twerking.gif" alt="help me">
