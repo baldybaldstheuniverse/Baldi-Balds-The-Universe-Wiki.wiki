@@ -1,6 +1,9 @@
-**Characters** serve different roles in the gameplay (and to some extent, the story) of [[BBTU|Home]].
+**Characters** serve different roles in the gameplay (and to some extent, the [[Story]]) of [[BBTU|Home]].
 
-Most characters are activated when the [[YCTP|You Can't Think Pad]] is answered wrong. However, some remain exclusive to [[Events]], [[Random Spawns|Random Character Spawner]], and certain [[Rooms]].
+Most **characters** are activated when the [[YCTP|You Can't Think Pad]] is answered _wrong_. However, others remain _exclusive_ to [[Events]], [[Random Spawns|Random Character Spawner]], and certain [[Rooms]].
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d4caa9c1-1903-4962-9f6e-c33a13794b8c" alt="help me">
+</div>
 
 </table>
 
