@@ -28,7 +28,7 @@ Most **characters** are activated when the [[YCTP|You Can't Think Pad]] is answe
       PASSIVE
     </td>
     <td>
-      [[Player]] • [[Balsi]] • [[Wega]] • [[Dancing SpongeBob]] • [[Purgatory Baldi]] • [[Mr Square]] • [[Attic Baldi]] • [[Squidward]] • [[Sawnick]] • [[Baldloons]] • [[Crazy Dave]] • [[Withered Foxy]] • [[Springtrap]] • [[Balsi Shooter]] • [[Wega Flower]] • [[Fudgiscle]] • [[Spike-Wazowski]] • [[The Rock]] • [[• • • • • • • • • • • • • • • • • • • • • 
+      [[Player]] • [[Balsi]] • [[Wega]] • [[Dancing SpongeBob]] • [[Purgatory Baldi]] • [[Mr Square]] • [[Attic Baldi]] • [[Squidward]] • [[Sawnick]] • [[Baldloons]] • [[Crazy Dave]] • [[Withered Foxy]] • [[Springtrap]] • [[Balsi Shooter]] • [[Wega Flower]] • [[Fudgiscle]] • [[Spike-Wazowski]] • [[The Rock]] • [[Tutorial Baldi]] • • • • • • • • • • • • • • • • • • • • • 
     </td>
   </tr>
 </table>
